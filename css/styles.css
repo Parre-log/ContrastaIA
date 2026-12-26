@@ -1,0 +1,116 @@
+/* Hoja de estilos global de ContrastaIA: la comparten todas las páginas */
+
+/* 1. Variables: cambiar un color aquí lo cambia en toda la web */
+:root {
+  --tinta: #10231f;
+  --texto-suave: #4b5f5a;
+  --fondo: #ffffff;
+  --fondo-suave: #eef4f2;
+  --borde: #cddad6;
+  --verde: #0b6b57;
+  --verde-oscuro: #07483b;
+  --marcador: #ffe45c;
+  --error: #b3261e;
+  --ancho: 1100px;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--fondo);
+}
+h1, h2, h3 { line-height: 1.2; margin: 0 0 0.75rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1rem; max-width: 68ch; }
+a { color: var(--verde); }
+img { max-width: 100%; height: auto; display: block; }
+.rejilla + h2, .rejilla + .nota { margin-top: 2.5rem; }
+mark { background: var(--marcador); color: inherit; padding: 0 0.15em; }
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; }
+.contenedor { width: min(100% - 2.5rem, var(--ancho)); margin-inline: auto; }
+.seccion { padding: 3.5rem 0; }
+.seccion-suave { background: var(--fondo-suave); }
+.nota { font-size: 0.95rem; color: var(--texto-suave); }
+
+/* 3. Cabecera y menú */
+.cabecera { border-bottom: 1px solid var(--borde); position: sticky; top: 0; background: var(--fondo); z-index: 10; }
+.cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
+.marca { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.2rem; color: var(--tinta); text-decoration: none; }
+.menu { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.menu a { color: var(--tinta); text-decoration: none; padding: 0.4rem 0; border-bottom: 3px solid transparent; }
+.menu a:hover, .menu a[aria-current="page"] { border-bottom-color: var(--verde); }
+.boton-menu { display: none; }
+
+/* 4. Botones */
+.boton { display: inline-block; font: inherit; font-weight: 600; padding: 0.7rem 1.3rem; border-radius: 6px; border: 2px solid var(--verde); background: var(--verde); color: #fff; text-decoration: none; cursor: pointer; }
+.boton:hover { background: var(--verde-oscuro); border-color: var(--verde-oscuro); }
+.boton-secundario { background: transparent; color: var(--verde); }
+.boton-secundario:hover { color: #fff; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.5rem; }
+
+/* 5. Rejillas y tarjetas */
+.dos-columnas { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.tarjeta { background: var(--fondo); border: 1px solid var(--borde); border-radius: 8px; padding: 1.4rem; }
+.tarjeta > :last-child { margin-bottom: 0; }
+.precio { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.5rem; }
+.precio small { font-size: 1rem; font-weight: 400; color: var(--texto-suave); }
+
+/* 6. Demostración */
+textarea, input, select { width: 100%; font: inherit; color: inherit; padding: 0.7rem; border: 1px solid #7d918b; border-radius: 6px; background: #fff; }
+.resultado { margin-top: 1.25rem; padding: 1.2rem; border-left: 6px solid var(--verde); background: var(--fondo); }
+.resultado[data-nivel="medio"] { border-color: #b88700; }
+.resultado[data-nivel="alto"] { border-color: var(--error); }
+
+/* 7. Organigrama */
+.organigrama { display: grid; gap: 2.5rem; margin-top: 2rem; }
+.organigrama-fila { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.25rem; }
+.organigrama-fila:first-child { max-width: 280px; width: 100%; margin-inline: auto; position: relative; }
+.organigrama-fila:first-child::after { content: ""; position: absolute; left: 50%; bottom: -2.5rem; height: 2.5rem; border-left: 2px solid var(--borde); }
+.persona { text-align: center; }
+.persona img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; margin: 0 auto 0.8rem; }
+.rol { font-weight: 600; color: var(--verde); }
+.foto-perfil { width: 260px; border-radius: 8px; }
+
+/* 8. Blog, preguntas frecuentes y formulario */
+.filtros { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0; }
+.filtros .boton { padding: 0.4rem 1rem; }
+.filtros [aria-pressed="false"] { background: transparent; color: var(--verde); }
+.articulo { border-top: 1px solid var(--borde); padding: 2rem 0; }
+[hidden] { display: none !important; }
+details { border-bottom: 1px solid var(--borde); padding: 1rem 0; }
+summary { font-weight: 600; cursor: pointer; }
+details p { margin: 0.8rem 0 0; }
+.formulario { max-width: 620px; display: grid; gap: 1.1rem; }
+.formulario label { font-weight: 600; display: block; margin-bottom: 0.3rem; }
+.mensaje-error { color: var(--error); font-size: 0.95rem; margin: 0.3rem 0 0; }
+[aria-invalid="true"] { border: 2px solid var(--error); }
+.casilla { display: flex; gap: 0.6rem; align-items: flex-start; }
+.casilla input { width: auto; margin-top: 0.45rem; }
+.casilla label { font-weight: 400; margin: 0; }
+.exito { background: var(--fondo-suave); border-left: 6px solid var(--verde); padding: 1rem; }
+
+/* 9. Pie */
+.pie { background: var(--tinta); color: #e4eeeb; padding: 2.5rem 0; }
+.pie a { color: #fff; }
+.pie nav { display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; margin-bottom: 1rem; }
+
+/* 10. Móvil */
+@media (max-width: 860px) {
+  .dos-columnas { grid-template-columns: 1fr; gap: 2rem; }
+  /* El botón solo sale si hay JavaScript; sin él, el menú queda siempre visible */
+  .js .boton-menu { display: inline-block; font: inherit; padding: 0.4rem 0.9rem; background: transparent; border: 1px solid var(--borde); border-radius: 6px; color: var(--tinta); }
+  .cabecera .contenedor { flex-wrap: wrap; padding-block: 0.6rem; }
+  .cabecera nav { width: 100%; }
+  .menu { flex-direction: column; gap: 0.2rem; width: 100%; padding-top: 0.8rem; }
+  .js .menu:not(.abierto) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
