@@ -1,0 +1,63 @@
+// Código común a todas las páginas de ContrastaIA.
+// Cada bloque comprueba primero si su elemento existe en la página actual.
+
+document.documentElement.classList.add("js");
+
+// 1. Menú en móvil
+const botonMenu = document.querySelector(".boton-menu");
+const menu = document.querySelector(".menu");
+if (botonMenu && menu) {
+  botonMenu.addEventListener("click", () => {
+    const abierto = menu.classList.toggle("abierto");
+    botonMenu.setAttribute("aria-expanded", String(abierto));
+  });
+}
+
+// 2. Filtro de artículos del blog
+const filtros = document.querySelectorAll("[data-filtro]");
+filtros.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    filtros.forEach((b) => b.setAttribute("aria-pressed", String(b === boton)));
+    document.querySelectorAll("[data-categoria]").forEach((articulo) => {
+      const elegido = boton.dataset.filtro;
+      articulo.hidden = elegido !== "todo" && articulo.dataset.categoria !== elegido;
+    });
+  });
+});
+
+// 3. Formulario de contacto: valida y avisa, pero no envía datos a ningún sitio
+const formulario = document.querySelector("#formulario-contacto");
+if (formulario) {
+  const reglas = {
+    nombre: (campo) => (campo.value.trim().length >= 2 ? "" : "Escribe tu nombre."),
+    correo: (campo) =>
+      /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(campo.value.trim())
+        ? "" : "Escribe un correo válido, como nombre@ejemplo.com.",
+    motivo: (campo) => (campo.value ? "" : "Elige un motivo."),
+    mensaje: (campo) =>
+      campo.value.trim().length >= 10 ? "" : "Escribe un mensaje de al menos 10 caracteres.",
+    privacidad: (campo) => (campo.checked ? "" : "Tienes que aceptar la política de privacidad."),
+  };
+
+  const validarCampo = (nombre) => {
+    const campo = formulario.elements[nombre];
+    const error = reglas[nombre](campo);
+    document.querySelector(`#error-${nombre}`).textContent = error;
+    campo.setAttribute("aria-invalid", String(error !== ""));
+    return error === "";
+  };
+
+  formulario.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const exito = document.querySelector("#exito");
+    exito.hidden = true;
+    const fallidos = Object.keys(reglas).filter((nombre) => !validarCampo(nombre));
+    if (fallidos.length > 0) {
+      formulario.elements[fallidos[0]].focus();
+      return;
+    }
+    formulario.reset();
+    exito.hidden = false;
+    exito.focus();
+  });
+}
