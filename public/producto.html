@@ -10,6 +10,7 @@
   <script src="../js/main.js" defer></script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="contenedor">
       <a class="marca" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">ContrastaIA</a>
@@ -28,53 +29,85 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
     <section class="seccion">
-      <div class="contenedor">
-        <h1>Un asistente para revisar noticias dudosas</h1>
-        <p>Los bulos circulan más rápido que su desmentido y comprobar cada mensaje a mano lleva tiempo. ContrastaIA hace la primera revisión y deja la decisión final a la persona.</p>
+      <div class="contenedor dos-columnas">
+        <div>
+          <h1>Un asistente para revisar noticias dudosas</h1>
+          <p class="entrada">ContrastaIA hace la primera revisión de un texto, explica cada aviso y deja la decisión final a la persona.</p>
+          <div class="acciones">
+            <a class="boton" href="../index.html#prueba">Probar la demostración</a>
+            <a class="boton boton-secundario" href="#planes">Ver los planes</a>
+          </div>
+        </div>
+        <img src="../images/noticia-analizada.svg" alt="Mensaje analizado, con las expresiones sospechosas marcadas en amarillo y tres señales encontradas" width="460" height="380">
       </div>
     </section>
 
     <section class="seccion seccion-suave">
+      <div class="contenedor titulo-lateral">
+        <h2>El problema</h2>
+        <div>
+          <p class="entrada">Reenviar un mensaje cuesta un segundo. Comprobarlo exige buscar la fuente, la fecha y si alguien lo ha verificado ya.</p>
+          <p>Por eso mucha gente comparte sin comprobar. ContrastaIA acorta ese primer paso: señala qué revisar y por dónde empezar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="funcionamiento">
       <div class="contenedor">
         <h2>Cómo funciona</h2>
-        <ol>
-          <li><strong>Entrada.</strong> El usuario pega un texto o un enlace.</li>
-          <li><strong>Análisis del lenguaje.</strong> Un modelo de procesamiento del lenguaje natural busca tono alarmista, afirmaciones comprobables y fuentes vagas.</li>
-          <li><strong>Contraste.</strong> Las afirmaciones se comparan con verificaciones ya publicadas.</li>
-          <li><strong>Informe.</strong> Se muestran las señales encontradas, su explicación y enlaces para seguir comprobando.</li>
+        <ol class="pasos">
+          <li><strong>Entrada</strong> El usuario pega un texto o un enlace.</li>
+          <li><strong>Análisis del lenguaje</strong> Un modelo busca tono alarmista, afirmaciones comprobables y fuentes vagas.</li>
+          <li><strong>Contraste</strong> Las afirmaciones se comparan con verificaciones ya publicadas.</li>
+          <li><strong>Informe</strong> Se muestran las señales, su explicación y enlaces para seguir comprobando.</li>
         </ol>
         <p class="nota">Este es el diseño del producto ficticio. La demostración de la portada solo aplica cinco reglas de texto, sin inteligencia artificial.</p>
       </div>
     </section>
 
+    <section class="seccion seccion-suave">
+      <div class="contenedor titulo-lateral">
+        <h2>Funcionalidades principales</h2>
+        <dl class="lista">
+          <div><dt>Marcado en el texto</dt><dd>Resalta la frase exacta que genera cada aviso.</dd></div>
+          <div><dt>Búsqueda de verificaciones</dt><dd>Localiza desmentidos anteriores sobre la misma afirmación.</dd></div>
+          <div><dt>Extensión de navegador</dt><dd>Revisa un artículo sin salir de la página.</dd></div>
+          <div><dt>Panel para equipos</dt><dd>Reparte las comprobaciones y guarda el historial.</dd></div>
+        </dl>
+      </div>
+    </section>
+
     <section class="seccion">
       <div class="contenedor">
-        <h2>Funcionalidades principales</h2>
-        <div class="rejilla">
-          <article class="tarjeta"><h3>Marcado en el texto</h3><p>Resalta la frase exacta que genera cada aviso.</p></article>
-          <article class="tarjeta"><h3>Búsqueda de verificaciones</h3><p>Localiza desmentidos anteriores sobre la misma afirmación.</p></article>
-          <article class="tarjeta"><h3>Extensión de navegador</h3><p>Revisa un artículo sin salir de la página.</p></article>
-          <article class="tarjeta"><h3>Panel para equipos</h3><p>Reparte las comprobaciones y guarda el historial.</p></article>
-        </div>
-
         <h2>Casos de uso</h2>
         <div class="rejilla">
-          <article class="tarjeta"><h3>En familia</h3><p>Llega una cadena por mensajería y quieres saber si conviene reenviarla.</p></article>
-          <article class="tarjeta"><h3>En clase</h3><p>Un docente enseña a reconocer señales de manipulación con ejemplos.</p></article>
-          <article class="tarjeta"><h3>En una redacción</h3><p>Un periodista decide qué afirmaciones debe comprobar primero.</p></article>
+          <article class="tarjeta"><h3>En familia</h3><p class="caso">Llega una cadena por mensajería y quieres saber si conviene reenviarla.</p><p>Pegas el mensaje y ves qué frases son sospechosas.</p></article>
+          <article class="tarjeta"><h3>En clase</h3><p class="caso">Un docente enseña a reconocer señales de manipulación con ejemplos.</p><p>El texto marcado sirve para comentar cada señal con el grupo.</p></article>
+          <article class="tarjeta"><h3>En una redacción</h3><p class="caso">Un periodista decide qué afirmaciones debe comprobar primero.</p><p>El panel reparte las comprobaciones y evita repetir trabajo ya hecho.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="seccion seccion-suave" id="planes">
+    <section class="seccion seccion-suave">
+      <div class="contenedor titulo-lateral">
+        <h2>Lo que no hace</h2>
+        <ul class="lista">
+          <li><strong>No da un veredicto</strong> <span>Una noticia cierta puede tener tono alarmista y un bulo puede estar bien escrito.</span></li>
+          <li><strong>No analiza imágenes ni vídeos</strong> <span>De momento trabaja solo con texto.</span></li>
+          <li><strong>No sustituye al verificador</strong> <span>Le ayuda a decidir por dónde empezar.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" id="planes">
       <div class="contenedor">
         <h2>Planes</h2>
-        <div class="rejilla">
-          <article class="tarjeta"><h3>Personal</h3><p class="precio">0 €</p><ul><li>10 revisiones al día</li><li>Explicación de cada señal</li></ul></article>
-          <article class="tarjeta"><h3>Pro</h3><p class="precio">6 € <small>al mes</small></p><ul><li>Revisiones ilimitadas</li><li>Extensión de navegador</li><li>Historial</li></ul></article>
-          <article class="tarjeta"><h3>Equipos</h3><p class="precio">49 € <small>al mes</small></p><ul><li>Hasta 10 personas</li><li>Panel compartido</li><li>Informes exportables</li></ul></article>
+        <div class="planes">
+          <article class="plan"><h3>Personal</h3><p class="precio">0 €</p><p>Para revisar mensajes sueltos.</p><ul><li>10 revisiones al día</li><li>Explicación de cada señal</li></ul></article>
+          <article class="plan"><h3>Pro</h3><p class="precio">6 € <small>al mes</small></p><p>Para quien contrasta a menudo.</p><ul><li>Revisiones ilimitadas</li><li>Extensión de navegador</li><li>Historial</li></ul></article>
+          <article class="plan"><h3>Equipos</h3><p class="precio">49 € <small>al mes</small></p><p>Para centros educativos y redacciones.</p><ul><li>Hasta 10 personas</li><li>Panel compartido</li><li>Informes exportables</li></ul></article>
         </div>
         <p class="nota">Precios ficticios. El modelo de negocio es <em>freemium</em>: el plan gratuito da a conocer el servicio y las suscripciones lo financian.</p>
         <div class="acciones"><a class="boton" href="contacto.html">Solicitar una demostración</a></div>
