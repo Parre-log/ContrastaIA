@@ -46,9 +46,12 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 
 | Integrante | Rol | Justificación |
 | --- | --- | --- |
-| Óscar Parreño | CEO y CTO | Dirige el proyecto, crea el repositorio y coordina la parte técnica |
+| Óscar Parreño | CEO y CTO | Como CEO define la estrategia, representa a la empresa y busca alianzas. Como CTO supervisa la arquitectura técnica, coordina el desarrollo desde el repositorio que creó y cuida la calidad |
 | Íñigo Vélez | CPO y UX/UI Lead | Define el producto y diseña la interfaz. PENDIENTE: habilidades e intereses |
-| PENDIENTE | CMO y CFO | PENDIENTE |
+| PENDIENTE | PENDIENTE | PENDIENTE |
+| PENDIENTE | PENDIENTE | PENDIENTE |
+
+Roles por repartir: CMO, COO y CFO.
 
 ## 4. Tecnologías utilizadas
 
