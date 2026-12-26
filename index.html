@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContrastaIA | Contrasta antes de compartir</title>
+  <meta name="description" content="ContrastaIA señala las partes dudosas de una noticia y ayuda a encontrar la fuente original.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/demo.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">ContrastaIA</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav aria-label="Principal">
+        <ul class="menu" id="menu">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="public/producto.html">Producto</a></li>
+          <li><a href="public/startup.html">Startup</a></li>
+          <li><a href="public/equipo.html">Equipo</a></li>
+          <li><a href="public/blog.html">Blog</a></li>
+          <li><a href="public/socios.html">Socios</a></li>
+          <li><a href="public/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h1>Contrasta <mark>antes de compartir</mark></h1>
+          <p>Pega una noticia o un mensaje reenviado. ContrastaIA marca lo que resulta sospechoso, explica por qué y te indica dónde comprobarlo.</p>
+          <div class="acciones">
+            <a class="boton" href="#prueba">Probar la demostración</a>
+            <a class="boton boton-secundario" href="public/producto.html">Ver el producto</a>
+          </div>
+        </div>
+        <img src="images/noticia-analizada.svg" alt="Ejemplo de mensaje analizado, con las expresiones sospechosas marcadas en amarillo y tres señales encontradas" width="460" height="380">
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave">
+      <div class="contenedor">
+        <h2>Qué ganas al usarlo</h2>
+        <div class="rejilla">
+          <article class="tarjeta"><h3>Entiendes el motivo</h3><p>No recibes solo una nota: ves qué frase ha activado cada aviso.</p></article>
+          <article class="tarjeta"><h3>Llegas a la fuente</h3><p>Te proponemos verificadores y documentos donde contrastar el dato.</p></article>
+          <article class="tarjeta"><h3>Decides tú</h3><p>La herramienta orienta. La conclusión siempre es de una persona.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="prueba">
+      <div class="contenedor">
+        <h2>Prueba la demostración</h2>
+        <p>Esta versión busca cinco señales de alerta con reglas sencillas. El texto se analiza en tu navegador y no se envía a ningún sitio.</p>
+        <form id="demo">
+          <label for="texto-demo">Texto que quieres revisar</label>
+          <textarea id="texto-demo" rows="5">¡¡URGENTE!! PÁSALO ANTES DE QUE LO BORREN. Dicen que mañana cierran todos los colegios de España.</textarea>
+          <div class="acciones"><button class="boton" type="submit">Revisar texto</button></div>
+        </form>
+        <div class="resultado" id="resultado-demo" role="status" hidden></div>
+        <noscript><p>La demostración necesita JavaScript.</p></noscript>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave">
+      <div class="contenedor">
+        <h2>Conoce el proyecto</h2>
+        <div class="rejilla">
+          <a class="tarjeta" href="public/startup.html">Quiénes somos y qué buscamos</a>
+          <a class="tarjeta" href="public/equipo.html">El equipo y sus roles</a>
+          <a class="tarjeta" href="public/blog.html">Artículos sobre desinformación</a>
+          <a class="tarjeta" href="public/socios.html">Organizaciones de referencia</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <nav aria-label="Información legal">
+        <a href="public/faq.html">Preguntas frecuentes</a>
+        <a href="public/legal.html#condiciones">Condiciones de uso</a>
+        <a href="public/legal.html#privacidad">Política de privacidad</a>
+        <a href="public/legal.html#aviso">Aviso legal</a>
+      </nav>
+      <p>ContrastaIA es una startup ficticia creada para una práctica universitaria. No vende ningún producto real.</p>
+    </div>
+  </footer>
+</body>
+</html>
