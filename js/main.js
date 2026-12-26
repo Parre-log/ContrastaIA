@@ -11,6 +11,13 @@ if (botonMenu && menu) {
     const abierto = menu.classList.toggle("abierto");
     botonMenu.setAttribute("aria-expanded", String(abierto));
   });
+  // La tecla Escape cierra el menú y devuelve el foco al botón
+  menu.addEventListener("keydown", (evento) => {
+    if (evento.key !== "Escape" || !menu.classList.contains("abierto")) return;
+    menu.classList.remove("abierto");
+    botonMenu.setAttribute("aria-expanded", "false");
+    botonMenu.focus();
+  });
 }
 
 // 2. Filtro de artículos del blog
@@ -46,6 +53,11 @@ if (formulario) {
     campo.setAttribute("aria-invalid", String(error !== ""));
     return error === "";
   };
+
+  // Si un campo tenía error, se vuelve a comprobar mientras se corrige
+  formulario.addEventListener("input", (evento) => {
+    if (evento.target.getAttribute("aria-invalid") === "true") validarCampo(evento.target.name);
+  });
 
   formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
