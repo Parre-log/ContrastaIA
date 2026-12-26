@@ -37,8 +37,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 
 | Integrante | Rol | Justificación |
 | --- | --- | --- |
-| Óscar Parreño | CTO | Crea el repositorio y coordina la parte técnica |
-| PENDIENTE | CEO | PENDIENTE |
+| Óscar Parreño | CEO y CTO | Dirige el proyecto, crea el repositorio y coordina la parte técnica |
 | PENDIENTE | CPO y UX/UI | PENDIENTE |
 | PENDIENTE | CMO y CFO | PENDIENTE |
 
