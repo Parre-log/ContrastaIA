@@ -37,7 +37,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 
 | Integrante | Rol | Justificación |
 | --- | --- | --- |
-| Óscar Parreño | CEO y CTO | Dirige el proyecto, crea el repositorio y coordina la parte técnica |
+| Óscar Parreño | CEO y CTO | Como CEO define la estrategia, representa a la empresa y busca alianzas. Como CTO supervisa la arquitectura técnica, coordina el desarrollo desde el repositorio que creó y cuida la calidad |
 | PENDIENTE | CPO y UX/UI | PENDIENTE |
 | PENDIENTE | CMO y CFO | PENDIENTE |
 
