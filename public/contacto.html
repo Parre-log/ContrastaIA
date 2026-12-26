@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | ContrastaIA</title>
+  <meta name="description" content="Solicita información o una demostración de ContrastaIA.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">ContrastaIA</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav aria-label="Principal">
+        <ul class="menu" id="menu">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion">
+      <div class="contenedor">
+        <h1>Hablemos</h1>
+        <p>Pide información, plantea una duda o solicita una demostración. Todos los campos son obligatorios.</p>
+        <p class="nota">Este formulario es una simulación: comprueba los datos en tu navegador, pero no los envía ni los guarda.</p>
+        <form class="formulario" id="formulario-contacto" novalidate>
+          <div>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" aria-describedby="error-nombre">
+            <p class="mensaje-error" id="error-nombre"></p>
+          </div>
+          <div>
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" aria-describedby="error-correo">
+            <p class="mensaje-error" id="error-correo"></p>
+          </div>
+          <div>
+            <label for="motivo">Motivo</label>
+            <select id="motivo" name="motivo" aria-describedby="error-motivo">
+              <option value="">Elige una opción</option>
+              <option>Solicitar una demostración</option>
+              <option>Pedir información</option>
+              <option>Proponer una colaboración</option>
+            </select>
+            <p class="mensaje-error" id="error-motivo"></p>
+          </div>
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" aria-describedby="error-mensaje"></textarea>
+            <p class="mensaje-error" id="error-mensaje"></p>
+          </div>
+          <div>
+            <div class="casilla">
+              <input id="privacidad" name="privacidad" type="checkbox" aria-describedby="error-privacidad">
+              <label for="privacidad">He leído la <a href="legal.html#privacidad">política de privacidad</a></label>
+            </div>
+            <p class="mensaje-error" id="error-privacidad"></p>
+          </div>
+          <div><button class="boton" type="submit">Validar mensaje</button></div>
+          <p class="exito" id="exito" role="status" tabindex="-1" hidden>Los datos son correctos. Al ser una simulación, no se ha enviado nada.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <nav aria-label="Información legal">
+        <a href="faq.html">Preguntas frecuentes</a>
+        <a href="legal.html#condiciones">Condiciones de uso</a>
+        <a href="legal.html#privacidad">Política de privacidad</a>
+        <a href="legal.html#aviso">Aviso legal</a>
+      </nav>
+      <p>ContrastaIA es una startup ficticia creada para una práctica universitaria. No vende ningún producto real.</p>
+    </div>
+  </footer>
+</body>
+</html>

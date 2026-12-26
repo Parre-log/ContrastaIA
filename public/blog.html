@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | ContrastaIA</title>
+  <meta name="description" content="Artículos sobre bulos, verificación y tecnología.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">ContrastaIA</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav aria-label="Principal">
+        <ul class="menu" id="menu">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion">
+      <div class="contenedor">
+        <h1>Blog</h1>
+        <p>Consejos, tecnología y novedades del proyecto.</p>
+        <div class="filtros" role="group" aria-label="Filtrar artículos">
+          <button class="boton" type="button" data-filtro="todo" aria-pressed="true">Todo</button>
+          <button class="boton" type="button" data-filtro="consejos" aria-pressed="false">Consejos</button>
+          <button class="boton" type="button" data-filtro="tecnologia" aria-pressed="false">Tecnología</button>
+          <button class="boton" type="button" data-filtro="proyecto" aria-pressed="false">Proyecto</button>
+        </div>
+
+        <article class="articulo" data-categoria="consejos">
+          <h2>Cuatro comprobaciones antes de reenviar</h2>
+          <p>Primero, mira quién lo publica y si se identifica. Después, busca la misma información en otros medios. Comprueba también la fecha, porque muchos bulos reciclan noticias antiguas. Por último, busca la imagen original: una foto real puede estar fuera de contexto.</p>
+          <p>Si un mensaje te pide compartirlo con prisa, es un buen motivo para parar.</p>
+        </article>
+
+        <article class="articulo" data-categoria="tecnologia">
+          <h2>Cómo reconoce un ordenador un texto sospechoso</h2>
+          <p>Un clasificador aprende a partir de ejemplos ya etiquetados. Convierte cada texto en números, busca patrones que se repiten y calcula a qué grupo se parece más un texto nuevo.</p>
+          <p>Tiene un límite importante: reconoce estilos, no hechos. Una mentira bien escrita puede pasar desapercibida y una noticia cierta con un titular exagerado puede dar un falso aviso. Por eso hace falta contrastar con fuentes.</p>
+        </article>
+
+        <article class="articulo" data-categoria="proyecto">
+          <h2>La web de ContrastaIA echa a andar</h2>
+          <p>Publicamos la primera versión con la estructura del sitio, la descripción del producto y una demostración que funciona en el navegador. Los perfiles del equipo se irán completando.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <nav aria-label="Información legal">
+        <a href="faq.html">Preguntas frecuentes</a>
+        <a href="legal.html#condiciones">Condiciones de uso</a>
+        <a href="legal.html#privacidad">Política de privacidad</a>
+        <a href="legal.html#aviso">Aviso legal</a>
+      </nav>
+      <p>ContrastaIA es una startup ficticia creada para una práctica universitaria. No vende ningún producto real.</p>
+    </div>
+  </footer>
+</body>
+</html>
