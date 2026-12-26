@@ -69,6 +69,9 @@ textarea, input, select { width: 100%; font: inherit; color: inherit; padding: 0
 .resultado { margin-top: 1.25rem; padding: 1.2rem; border-left: 6px solid var(--verde); background: var(--fondo); }
 .resultado[data-nivel="medio"] { border-color: #b88700; }
 .resultado[data-nivel="alto"] { border-color: var(--error); }
+/* Respeta los saltos de línea del texto pegado y parte los enlaces largos */
+.texto-revisado { padding: 1rem; border: 1px solid var(--borde); border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.resultado li { overflow-wrap: anywhere; }
 
 /* 7. Organigrama */
 .organigrama { display: grid; gap: 2.5rem; margin-top: 2rem; }
