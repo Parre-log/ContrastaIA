@@ -157,7 +157,7 @@ ul + h3 { margin-top: 1.8rem; }
 
 /* 9. Organigrama y perfiles */
 .organigrama { margin-top: 3rem; }
-.organigrama-fila { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.5rem; }
+.organigrama-fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .organigrama-fila:first-child { grid-template-columns: minmax(0, 300px); justify-content: center; }
 .persona { position: relative; text-align: center; background: var(--fondo); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; }
 .persona h2 { font-size: 1.3rem; margin-bottom: 0.3rem; }
