@@ -11,6 +11,7 @@
   <script src="js/demo.js" defer></script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="contenedor">
       <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">ContrastaIA</a>
@@ -29,55 +30,73 @@
     </div>
   </header>
 
-  <main>
-    <section class="seccion">
-      <div class="contenedor dos-columnas">
-        <div>
-          <h1>Contrasta <mark>antes de compartir</mark></h1>
-          <p>Pega una noticia o un mensaje reenviado. ContrastaIA marca lo que resulta sospechoso, explica por qué y te indica dónde comprobarlo.</p>
-          <div class="acciones">
-            <a class="boton" href="#prueba">Probar la demostración</a>
-            <a class="boton boton-secundario" href="public/producto.html">Ver el producto</a>
+  <main id="contenido">
+    <section class="portada">
+      <div class="contenedor">
+        <div class="portada-titular">
+          <h1>Contrasta antes de compartir</h1>
+          <p class="entrada">Pega una noticia o un mensaje reenviado. ContrastaIA marca lo que resulta sospechoso, explica por qué y te indica dónde comprobarlo.</p>
+        </div>
+
+        <div class="demo" id="prueba">
+          <form id="demo">
+            <h2><label for="texto-demo">Prueba la demostración</label></h2>
+            <div class="demo-ejemplos">
+              <span>Ejemplos inventados:</span>
+              <button class="enlace-boton" type="button" data-ejemplo="cadena">Cadena alarmista</button>
+              <button class="enlace-boton" type="button" data-ejemplo="rumor">Rumor</button>
+              <button class="enlace-boton" type="button" data-ejemplo="fuente">Noticia con fuente</button>
+            </div>
+            <textarea id="texto-demo" rows="5">¡¡URGENTE!! PÁSALO ANTES DE QUE LO BORREN. Dicen que mañana cierran todos los colegios de España.</textarea>
+            <!-- js/demo.js escribe aquí el texto con las frases marcadas -->
+            <div class="texto-marcado" id="texto-marcado" hidden></div>
+            <div class="acciones">
+              <button class="boton" id="revisar" type="submit">Revisar texto</button>
+              <button class="boton" id="editar" type="button" hidden>Probar con mi texto</button>
+              <a class="boton boton-secundario" href="public/producto.html">Ver el producto</a>
+            </div>
+          </form>
+          <div class="demo-notas" id="resultado-demo" role="status">
+            <noscript>
+              <p>La demostración necesita JavaScript. Este es un ejemplo del resultado:</p>
+              <img src="images/noticia-analizada.svg" alt="Mensaje analizado, con las expresiones sospechosas marcadas en amarillo y tres señales encontradas" width="460" height="380">
+            </noscript>
           </div>
         </div>
-        <img src="images/noticia-analizada.svg" alt="Ejemplo de mensaje analizado, con las expresiones sospechosas marcadas en amarillo y tres señales encontradas" width="460" height="380">
       </div>
     </section>
 
-    <section class="seccion seccion-suave">
-      <div class="contenedor">
+    <section class="seccion">
+      <div class="contenedor titulo-lateral">
         <h2>Qué ganas al usarlo</h2>
-        <div class="rejilla">
-          <article class="tarjeta"><h3>Entiendes el motivo</h3><p>No recibes solo una nota: ves qué frase ha activado cada aviso.</p></article>
-          <article class="tarjeta"><h3>Llegas a la fuente</h3><p>Te proponemos verificadores y documentos donde contrastar el dato.</p></article>
-          <article class="tarjeta"><h3>Decides tú</h3><p>La herramienta orienta. La conclusión siempre es de una persona.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion" id="prueba">
-      <div class="contenedor">
-        <h2>Prueba la demostración</h2>
-        <p>Esta versión busca cinco señales de alerta con reglas sencillas. El texto se analiza en tu navegador y no se envía a ningún sitio.</p>
-        <form id="demo">
-          <label for="texto-demo">Texto que quieres revisar</label>
-          <textarea id="texto-demo" rows="5">¡¡URGENTE!! PÁSALO ANTES DE QUE LO BORREN. Dicen que mañana cierran todos los colegios de España.</textarea>
-          <div class="acciones"><button class="boton" type="submit">Revisar texto</button></div>
-        </form>
-        <div class="resultado" id="resultado-demo" role="status" hidden></div>
-        <noscript><p>La demostración necesita JavaScript.</p></noscript>
+        <dl class="lista">
+          <div><dt>Entiendes el motivo</dt><dd>No recibes solo una nota: ves qué frase ha activado cada aviso.</dd></div>
+          <div><dt>Llegas a la fuente</dt><dd>Te proponemos verificadores y documentos donde contrastar el dato.</dd></div>
+          <div><dt>Decides tú</dt><dd>La herramienta orienta. La conclusión siempre es de una persona.</dd></div>
+        </dl>
       </div>
     </section>
 
     <section class="seccion seccion-suave">
-      <div class="contenedor">
-        <h2>Conoce el proyecto</h2>
-        <div class="rejilla">
-          <a class="tarjeta" href="public/startup.html">Quiénes somos y qué buscamos</a>
-          <a class="tarjeta" href="public/equipo.html">El equipo y sus roles</a>
-          <a class="tarjeta" href="public/blog.html">Artículos sobre desinformación</a>
-          <a class="tarjeta" href="public/socios.html">Organizaciones de referencia</a>
+      <div class="contenedor titulo-lateral">
+        <h2>Qué hace esta demostración</h2>
+        <div>
+          <p>Busca cinco señales de alerta con reglas sencillas, sin inteligencia artificial. El texto se analiza en tu navegador y no se envía a ningún sitio.</p>
+          <p>El producto completo comparará además las afirmaciones con verificaciones ya publicadas.</p>
+          <a class="boton" href="public/producto.html#funcionamiento">Ver cómo funciona el producto</a>
         </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor titulo-lateral">
+        <h2>Conoce el proyecto</h2>
+        <ul class="lista">
+          <li><a href="public/startup.html">La startup</a> <span>Quiénes somos y qué buscamos</span></li>
+          <li><a href="public/equipo.html">El equipo</a> <span>Organigrama, roles y perfiles</span></li>
+          <li><a href="public/blog.html">El blog</a> <span>Artículos sobre desinformación</span></li>
+          <li><a href="public/socios.html">Los socios</a> <span>Organizaciones de referencia</span></li>
+        </ul>
       </div>
     </section>
   </main>
