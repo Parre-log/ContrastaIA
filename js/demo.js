@@ -9,8 +9,9 @@ const TOTAL_MAYUSCULAS = 3; // palabras en mayúsculas necesarias para avisar
 const SENALES = [
   {
     texto: "Usa expresiones alarmistas o pide compartir con urgencia.",
+    // \b exige que la palabra empiece ahí: «insurgentes» no cuenta como «urgente»
     busca: (t) =>
-      fragmentos(t, /urgente|comp[aá]rtelo|p[aá]salo|antes de que lo borren|no quieren que sepas|te lo ocultan|incre[ií]ble/gi),
+      fragmentos(t, /\b(urgente|comp[aá]rtelo|p[aá]salo|antes de que lo borren|no quieren que sepas|te lo ocultan|incre[ií]ble)/gi),
   },
   {
     texto: "Abusa de las mayúsculas.",
@@ -26,12 +27,13 @@ const SENALES = [
   },
   {
     texto: "Atribuye la información a fuentes vagas.",
-    busca: (t) => fragmentos(t, /dicen que|seg[uú]n expertos|un amigo|me han dicho|fuentes cercanas|se rumorea/gi),
+    busca: (t) => fragmentos(t, /\b(dicen que|me han dicho|fuentes cercanas|se rumorea|(seg[uú]n )?una? (amig|conocid|vecin)[oa]|seg[uú]n (un |una )?expert(os|as|o|a))/gi),
   },
   {
     texto: "No incluye ningún enlace ni cita una fuente concreta.",
-    // Afecta a todo el texto, así que no hay ninguna frase que marcar
-    busca: (t) => (/https?:\/\/|www\.|seg[uú]n (el|la|un|una) /i.test(t) ? null : []),
+    // Afecta a todo el texto, así que no hay ninguna frase que marcar.
+    // (?!...) descarta las fuentes vagas: «según un amigo» no es una fuente concreta
+    busca: (t) => (/https?:\/\/|www\.|seg[uú]n (el|la|un|una) (?!amig|conocid|vecin|expert)/i.test(t) ? null : []),
   },
 ];
 
@@ -139,7 +141,7 @@ if (formularioDemo) {
   };
 
   const revisar = () => {
-    const texto = campo.value.trim();
+    const texto = campo.value.trim().normalize("NFC"); // une cada letra con su tilde
     if (texto.length < 20) {
       pedirTexto("El texto es demasiado corto");
       campo.focus();

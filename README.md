@@ -37,8 +37,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 
 | Integrante | Rol | Justificación |
 | --- | --- | --- |
-| Óscar Parreño | CTO | Crea el repositorio y coordina la parte técnica |
-| PENDIENTE | CEO | PENDIENTE |
+| Óscar Parreño | CEO y CTO | Dirige el proyecto, crea el repositorio y coordina la parte técnica |
 | PENDIENTE | CPO y UX/UI | PENDIENTE |
 | PENDIENTE | CMO y CFO | PENDIENTE |
 
@@ -57,6 +56,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 - Web estática sin librerías, para que cualquier integrante pueda entender y explicar todo el código.
 - Rutas relativas, porque GitHub Pages publica el sitio dentro de `/ContrastaIA/`.
 - La demostración usa cinco reglas y no un modelo de IA, ya que todo debe ejecutarse en el navegador. La web lo avisa.
+- La demostración marca en el propio texto las expresiones que han activado cada aviso, para explicar el motivo y no dar solo una nota.
 - El formulario valida los datos, pero no los envía.
 
 ## 6. Selección de socios
