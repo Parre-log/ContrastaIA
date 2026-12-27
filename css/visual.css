@@ -1,0 +1,35 @@
+/* 1. Carga la letra Anton */
+@font-face {
+  font-family: "Anton";
+  src: url("fuentes/anton.woff2");
+}
+
+/* 2. Títulos con la letra Anton */
+.visual h1,
+.visual h2 {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+}
+
+/* 3. Recuadros verdes */
+.visual h1,
+.visual .tarjeta,
+.visual .articulo h2,
+.visual dl div {
+  background: var(--verde);
+  color: white;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+/* 4. Enlaces blancos dentro de los recuadros */
+.visual .tarjeta a {
+  color: white;
+}
+
+/* 5. Blog: el texto va debajo del título */
+.visual .articulo {
+  display: block;
+  border: 0;
+}

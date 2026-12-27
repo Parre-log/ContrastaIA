@@ -56,7 +56,7 @@ Roles por repartir: CMO, COO y CFO.
 ## 4. Tecnologías utilizadas
 
 - **HTML:** estructura y contenido, con etiquetas semánticas.
-- **CSS:** una única hoja global, `css/styles.css`, con variables, *grid* y adaptación a móvil. Las fuentes Schibsted Grotesk y Source Serif 4 (licencia OFL) están en `css/fuentes/`.
+- **CSS:** una hoja global, `css/styles.css`, y otra para las páginas más visuales, `css/visual.css`, con variables, *grid* y adaptación a móvil. Las fuentes Schibsted Grotesk, Source Serif 4 y Anton (licencia OFL) están en `css/fuentes/`.
 - **JavaScript:** `js/main.js` (menú, filtro del blog y formulario) y `js/demo.js` (demostración de la portada).
 - **Git y GitHub Pages:** control de versiones y publicación.
 - **Inteligencia artificial:** se ha usado Claude como apoyo para redactar los contenidos y programar la primera versión, y para rediseñar la interfaz.
