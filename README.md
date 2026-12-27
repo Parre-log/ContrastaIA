@@ -47,7 +47,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 | Integrante | Rol | Justificación |
 | --- | --- | --- |
 | Óscar Parreño | CEO y CTO | Como CEO define la estrategia, representa a la empresa y busca alianzas. Como CTO supervisa la arquitectura técnica, coordina el desarrollo desde el repositorio que creó y cuida la calidad |
-| Íñigo Vélez | CPO y UX/UI Lead | Define el producto y diseña la interfaz. PENDIENTE: habilidades e intereses |
+| Íñigo Vélez | CPO y UX/UI Lead | En la Práctica 1 se encargó de las aplicaciones, los casos de uso, las ventajas y las limitaciones de estos sistemas. Ese trabajo es la base del producto: como CPO define a quién ayuda, qué hace y qué no hace. Como UX/UI Lead lo traslada a la interfaz, para que cada aviso se entienda y la web funcione bien en móvil |
 | PENDIENTE | PENDIENTE | PENDIENTE |
 | PENDIENTE | PENDIENTE | PENDIENTE |
 
