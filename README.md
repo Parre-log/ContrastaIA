@@ -40,7 +40,7 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 | Redacción | Decidir qué comprobar primero | Panel compartido y búsqueda de verificaciones |
 
 - **Propuesta de valor:** explicar qué resulta sospechoso y dónde comprobarlo, sin dar un veredicto automático.
-- **Modelo de negocio:** *freemium*, con un plan gratuito y dos de suscripción.
+- **Modelo de negocio:** *freemium*, con un plan gratuito y dos de suscripción, que se pueden pagar al mes o al año (con 2 meses gratis).
 - **Límites:** solo analiza texto y no sustituye a un verificador. En la Práctica 1 vimos que estos sistemas dan falsos positivos, por ejemplo con la sátira, y por eso la decisión final es de una persona.
 
 ### Costes y sostenibilidad (supuesto)
@@ -52,9 +52,19 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 | Dominio y herramientas | 50 € |
 | **Total** | **550 €** |
 
-Con 100 suscripciones Pro (600 €) y 8 de Equipos (392 €) se ingresan 992 € al mes,
-es decir, 442 € más que los gastos, sin contar sueldos ni impuestos.
-Solo con el plan Pro, harían falta 92 suscriptores para cubrir gastos.
+| Plan | Pago mensual | Pago anual | Equivalente al mes si es anual |
+| --- | --- | --- | --- |
+| Pro | 6 € | 60 € | 5 € |
+| Equipos | 49 € | 490 € | 40,83 € |
+
+Con 100 suscripciones Pro y 8 de Equipos, sin contar sueldos ni impuestos:
+
+| Escenario | Ingresos al mes | Margen sobre 550 € de gastos | Suscriptores Pro para cubrir gastos (solo Pro) |
+| --- | --- | --- | --- |
+| Todos pagan al mes | 992 € | 442 € | 92 |
+| Todos pagan al año | 827 € | 277 € | 110 |
+
+El pago anual reduce el ingreso medio, pero asegura el cobro de 12 meses por adelantado.
 
 ## 3. Asignación de roles
 

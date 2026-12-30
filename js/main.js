@@ -73,3 +73,17 @@ if (formulario) {
     exito.focus();
   });
 }
+
+// 4. Cambia entre pago mensual y anual
+const botonesPeriodo = document.querySelectorAll("[data-periodo]");
+botonesPeriodo.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    const anual = boton.dataset.periodo === "anio";
+    botonesPeriodo.forEach((b) => b.setAttribute("aria-pressed", String(b === boton)));
+    document.querySelectorAll(".precio[data-mes]").forEach((precio) => {
+      precio.querySelector("span").textContent = anual ? precio.dataset.anio : precio.dataset.mes;
+      precio.querySelector("small").textContent = anual ? "al año" : "al mes";
+    });
+    document.querySelectorAll(".ahorro").forEach((texto) => (texto.hidden = !anual));
+  });
+});

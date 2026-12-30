@@ -104,11 +104,37 @@
 
     <section class="seccion" id="planes">
       <div class="contenedor">
-        <h2>Planes</h2>
+        <div class="planes-cabecera">
+          <h2>Planes</h2>
+          <div class="periodo" role="group" aria-label="Forma de pago">
+            <button type="button" data-periodo="mes" aria-pressed="true">Mensual</button>
+            <button type="button" data-periodo="anio" aria-pressed="false">Anual</button>
+          </div>
+        </div>
         <div class="planes">
           <article class="plan"><h3>Personal</h3><p class="precio">0 €</p><p>Para revisar mensajes sueltos.</p><ul><li>10 revisiones al día</li><li>Explicación de cada señal</li></ul></article>
-          <article class="plan"><h3>Pro</h3><p class="precio">6 € <small>al mes</small></p><p>Para quien contrasta a menudo.</p><ul><li>Revisiones ilimitadas</li><li>Extensión de navegador</li><li>Historial</li></ul></article>
-          <article class="plan"><h3>Equipos</h3><p class="precio">49 € <small>al mes</small></p><p>Para centros educativos y redacciones.</p><ul><li>Hasta 10 personas</li><li>Panel compartido</li><li>Informes exportables</li></ul></article>
+          <article class="plan">
+            <h3>Pro</h3>
+            <p class="precio" data-mes="6 €" data-anio="60 €"><span>6 €</span> <small>al mes</small></p>
+            <p class="ahorro" hidden>Equivale a 5 € al mes. Ahorras 12 € (2 meses gratis).</p>
+            <p>Para quien contrasta a menudo.</p>
+            <ul>
+              <li>Revisiones ilimitadas</li>
+              <li>Extensión de navegador</li>
+              <li>Historial</li>
+            </ul>
+          </article>
+          <article class="plan">
+            <h3>Equipos</h3>
+            <p class="precio" data-mes="49 €" data-anio="490 €"><span>49 €</span> <small>al mes</small></p>
+            <p class="ahorro" hidden>Equivale a 40,83 € al mes. Ahorras 98 € (2 meses gratis).</p>
+            <p>Para centros educativos y redacciones.</p>
+            <ul>
+              <li>Hasta 10 personas</li>
+              <li>Panel compartido</li>
+              <li>Informes exportables</li>
+            </ul>
+          </article>
         </div>
         <p class="nota">Precios ficticios. El modelo de negocio es <em>freemium</em>: el plan gratuito da a conocer el servicio y las suscripciones lo financian.</p>
         <div class="acciones"><a class="boton" href="contacto.html">Solicitar una demostración</a></div>

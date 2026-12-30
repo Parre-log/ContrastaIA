@@ -154,6 +154,15 @@ ul + h3 { margin-top: 1.8rem; }
 .plan ul { margin-bottom: 0; }
 .precio { font-size: 2.6rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 0.6rem; }
 .precio small { font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--texto-suave); }
+.planes-cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.planes-cabecera h2 { margin: 0; }
+.periodo { display: none; border: 1px solid var(--verde); border-radius: var(--radio); overflow: hidden; }
+.js .periodo { display: inline-flex; }
+.periodo button { font: inherit; font-weight: 650; padding: 0.45rem 1.1rem; border: 0; background: transparent; color: var(--verde); cursor: pointer; }
+.periodo button[aria-pressed="true"] { background: var(--verde); color: #fff; }
+.periodo button:focus-visible { outline-offset: -4px; }
+.periodo button[aria-pressed="true"]:focus-visible { outline-color: #fff; }
+.ahorro { font-weight: 650; color: var(--verde); }
 
 /* 9. Organigrama y perfiles */
 .organigrama { margin-top: 3rem; }
