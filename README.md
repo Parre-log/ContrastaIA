@@ -43,6 +43,19 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 - **Modelo de negocio:** *freemium*, con un plan gratuito y dos de suscripción.
 - **Límites:** solo analiza texto y no sustituye a un verificador. En la Práctica 1 vimos que estos sistemas dan falsos positivos, por ejemplo con la sátira, y por eso la decisión final es de una persona.
 
+### Costes y sostenibilidad (supuesto)
+
+| Gasto mensual | Importe |
+| --- | --- |
+| Servidores y modelo de IA | 200 € |
+| Marketing | 300 € |
+| Dominio y herramientas | 50 € |
+| **Total** | **550 €** |
+
+Con 100 suscripciones Pro (600 €) y 8 de Equipos (392 €) se ingresan 992 € al mes,
+es decir, 442 € más que los gastos, sin contar sueldos ni impuestos.
+Solo con el plan Pro, harían falta 92 suscriptores para cubrir gastos.
+
 ## 3. Asignación de roles
 
 | Integrante | Rol | Justificación |
