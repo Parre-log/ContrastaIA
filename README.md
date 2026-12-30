@@ -21,7 +21,8 @@ graph TD
   I --> L[Información legal]
   E --> M1[Óscar Parreño]
   E --> M2[Íñigo Vélez]
-  E --> M3[Resto de integrantes: PENDIENTE]
+  E --> M3[Carlos Guadalupe]
+  E --> M4[Resto de integrantes: PENDIENTE]
 ```
 
 El menú y el pie son iguales en todas las páginas, así que se puede ir de una a otra sin volver a la portada.
@@ -48,10 +49,10 @@ El menú y el pie son iguales en todas las páginas, así que se puede ir de una
 | --- | --- | --- |
 | Óscar Parreño | CEO y CTO | Como CEO define la estrategia, representa a la empresa y busca alianzas. Como CTO supervisa la arquitectura técnica, coordina el desarrollo desde el repositorio que creó y cuida la calidad |
 | Íñigo Vélez | CPO y UX/UI Lead | En la Práctica 1 se encargó de las aplicaciones, los casos de uso, las ventajas y las limitaciones de estos sistemas. Ese trabajo es la base del producto: como CPO define a quién ayuda, qué hace y qué no hace. Como UX/UI Lead lo traslada a la interfaz, para que cada aviso se entienda y la web funcione bien en móvil |
-| PENDIENTE | PENDIENTE | PENDIENTE |
+| Carlos Guadalupe | CMO y CFO | Como CMO desarrollo la marca, la comunicación y la captación de usuarios. Como CFO estimo los costes y los ingresos y cuido la sostenibilidad del proyecto |
 | PENDIENTE | PENDIENTE | PENDIENTE |
 
-Roles por repartir: CMO, COO y CFO.
+Roles por repartir: COO.
 
 ## 4. Tecnologías utilizadas
 
